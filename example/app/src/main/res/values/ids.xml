@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kodda yaratilgan ko'rinishlar uchun doimiy id'lar: holat burilish va jarayon tiklanishida saqlanadi. -->
+<resources>
+    <item name="lang_0" type="id" />
+    <item name="lang_1" type="id" />
+    <item name="lang_2" type="id" />
+    <item name="lang_3" type="id" />
+    <item name="lang_4" type="id" />
+    <item name="type_0" type="id" />
+    <item name="type_1" type="id" />
+    <item name="field_pinfl" type="id" />
+    <item name="field_series" type="id" />
+    <item name="field_number" type="id" />
+    <item name="field_birth" type="id" />
+    <item name="field_guid" type="id" />
+    <item name="field_app_guid" type="id" />
+    <item name="switch_result" type="id" />
+    <item name="switch_debug" type="id" />
+</resources>
