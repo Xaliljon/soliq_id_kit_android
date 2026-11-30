@@ -22,7 +22,7 @@ dependencyResolutionManagement {
 `app/build.gradle.kts`:
 ```kotlin
 dependencies {
-    implementation("uz.soliqid:soliqid:1.0.0")
+    implementation("uz.soliqid:soliqid:1.0.1")
 }
 ```
 YuzID (`uz.yuzid:yuzid`), ML Kit, CameraX and the other dependencies come transitively through the POM.

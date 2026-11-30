@@ -32,7 +32,7 @@ android {
 }
 
 dependencies {
-    implementation("uz.soliqid:soliqid:1.0.0")
+    implementation("uz.soliqid:soliqid:1.0.1")
 
     implementation("androidx.appcompat:appcompat:1.6.1")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.5.1")
